@@ -1,0 +1,418 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pesticides of India - Statewise</title>
+  <link rel="stylesheet" href="Abhay.css">
+</head>
+<body>
+  <!-- Header -->
+  <!-- <header>
+    <nav class="container">
+      <a href="#" class="logo">🌿 Pesticides of India</a>
+      <ul class="nav-links">
+        <li><a href="#states">States</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header> -->
+  <nav>
+    <div class="logo">🌿 Pesticides of India</div>
+    <ul class="nav-links">
+      <li><a href="#states">States</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="hero-content">
+      <h1>State-wise Pesticides in India</h1>
+      <p>Explore the commonly used pesticides across all 28 States and 8 Union Territories of India</p>
+    </div>
+  </section>
+  
+  <!-- Statewise Section -->
+  <section id="states" class="states">
+    <div class="container">
+      <h2>State-wise Pesticides</h2>
+
+      <!-- 🔍 Search Box -->
+      <div class="search-box">
+        <input type="text" id="searchInput" placeholder="Search for a state or UT..." onkeyup="searchState()">
+      </div>
+
+      <div class="state-grid" id="stateList">
+        
+        <!-- States -->
+        <!-- <div class="state-card"><h3>Andhra Pradesh</h3><ul><li>Imidacloprid</li><li>Chlorpyrifos</li><li>Carbendazim</li></ul></div> -->
+        <!-- <div class="state-card"><h3>Arunachal Pradesh</h3><ul><li>Mancozeb</li><li>Carbendazim</li><li>Malathion</li></ul></div>
+        <div class="state-card"><h3>Assam</h3><ul><li>Monocrotophos</li><li>Chlorantraniliprole</li><li>Triazophos</li></ul></div>
+        <div class="state-card"><h3>Bihar</h3><ul><li>Endosulfan</li><li>Carbofuran</li><li>Glyphosate</li></ul></div>
+        <div class="state-card"><h3>Chhattisgarh</h3><ul><li>Triazophos</li><li>Carbendazim</li><li>Imidacloprid</li></ul></div>
+        <div class="state-card"><h3>Goa</h3><ul><li>Mancozeb</li><li>Carbaryl</li><li>Malathion</li></ul></div>
+        <div class="state-card"><h3>Gujarat</h3><ul><li>Glyphosate</li><li>Imidacloprid</li><li>Endosulfan</li></ul></div>
+        <div class="state-card"><h3>Haryana</h3><ul><li>Monocrotophos</li><li>Carbofuran</li><li>Chlorpyrifos</li></ul></div>
+        <div class="state-card"><h3>Himachal Pradesh</h3><ul><li>Mancozeb</li><li>Carbendazim</li><li>Dichlorvos</li></ul></div>
+        <div class="state-card"><h3>Jharkhand</h3><ul><li>Carbaryl</li><li>Malathion</li><li>Endosulfan</li></ul></div>
+        <div class="state-card"><h3>Karnataka</h3><ul><li>Glyphosate</li><li>Imidacloprid</li><li>Chlorpyrifos</li></ul></div>
+        <div class="state-card"><h3>Kerala</h3><ul><li>Monocrotophos</li><li>Carbendazim</li><li>Malathion</li></ul></div>
+        <div class="state-card"><h3>Madhya Pradesh</h3><ul><li>Triazophos</li><li>Chlorpyrifos</li><li>Imidacloprid</li></ul></div>
+        <div class="state-card"><h3>Maharashtra</h3><ul><li>Imidacloprid</li><li>Carbendazim</li><li>Glyphosate</li></ul></div>
+        <div class="state-card"><h3>Manipur</h3><ul><li>Mancozeb</li><li>Carbendazim</li><li>Malathion</li></ul></div>
+        <div class="state-card"><h3>Meghalaya</h3><ul><li>Chlorantraniliprole</li><li>Malathion</li><li>Carbaryl</li></ul></div>
+        <div class="state-card"><h3>Mizoram</h3><ul><li>Carbendazim</li><li>Mancozeb</li><li>Endosulfan</li></ul></div>
+        <div class="state-card"><h3>Nagaland</h3><ul><li>Carbaryl</li><li>Malathion</li><li>Imidacloprid</li></ul></div>
+        <div class="state-card"><h3>Odisha</h3><ul><li>Triazophos</li><li>Carbofuran</li><li>Chlorpyrifos</li></ul></div>
+        <div class="state-card"><h3>Punjab</h3><ul><li>Monocrotophos</li><li>Chlorpyrifos</li><li>Glyphosate</li></ul></div>
+        <div class="state-card"><h3>Rajasthan</h3><ul><li>Endosulfan</li><li>Imidacloprid</li><li>Carbaryl</li></ul></div>
+        <div class="state-card"><h3>Sikkim</h3><ul><li>Mostly Organic (Limited Pesticide Use)</li></ul></div> -->
+        <div class="state-card">
+  <h3>Andhra Pradesh</h3>
+  <ul>
+    <li>Imidacloprid – Used to control sap-feeding insects like aphids and whiteflies</li>
+    <li>Chlorpyrifos – Broad-spectrum insecticide for soil and crop pests</li>
+    <li>Carbendazim – Fungicide for controlling seed and soil-borne diseases</li>
+  </ul>
+</div>
+
+<div class="state-card">
+  <h3>Arunachal Pradesh</h3>
+  <ul>
+    <li>Mancozeb – Fungicide for controlling leaf spots and blights</li>
+    <li>Carbendazim – Protects crops from fungal infections</li>
+    <li>Malathion – Controls a wide range of insects on fruits and vegetables</li>
+  </ul>
+</div>
+
+<div class="state-card">
+  <h3>Assam</h3>
+  <ul>
+    <li>Monocrotophos – Systemic insecticide for controlling sucking pests</li>
+    <li>Chlorantraniliprole – Effective against caterpillars and lepidopteran pests</li>
+    <li>Triazophos – Controls stem borers and leaf-eating insects</li>
+  </ul>
+</div>
+
+<div class="state-card">
+  <h3>Bihar</h3>
+  <ul>
+    <li>Endosulfan – Insecticide for cotton and vegetable pests (restricted use)</li>
+    <li>Carbofuran – Controls soil-dwelling insects in cereals and pulses</li>
+    <li>Glyphosate – Non-selective herbicide for weed management</li>
+  </ul>
+</div>
+
+<div class="state-card">
+  <h3>Chhattisgarh</h3>
+  <ul>
+    <li>Triazophos – Controls stem borers and leaf-eating insects in paddy</li>
+    <li>Carbendazim – Fungicide for cereals and vegetable crops</li>
+    <li>Imidacloprid – Protects crops from aphids, whiteflies, and leafhoppers</li>
+  </ul>
+</div>
+
+<div class="state-card">
+  <h3>Goa</h3>
+  <ul>
+    <li>Mancozeb – Fungicide for vegetable and fruit crops</li>
+    <li>Carbaryl – Insecticide for controlling chewing insects</li>
+    <li>Malathion – Used against fruit and vegetable pests</li>
+  </ul>
+</div>
+
+<div class="state-card">
+  <h3>Gujarat</h3>
+  <ul>
+    <li>Glyphosate – Non-selective herbicide for weed control</li>
+    <li>Imidacloprid – Controls sucking pests in cotton, vegetables, and fruits</li>
+    <li>Endosulfan – Insecticide (use limited due to environmental concerns)</li>
+  </ul>
+</div>
+
+<div class="state-card">
+  <h3>Haryana</h3>
+  <ul>
+    <li>Monocrotophos – Controls sap-sucking pests in cereals and vegetables</li>
+    <li>Carbofuran – Soil insecticide for paddy and maize</li>
+    <li>Chlorpyrifos – Broad-spectrum pest control in vegetables and cereals</li>
+  </ul>
+</div>
+
+<div class="state-card">
+  <h3>Himachal Pradesh</h3>
+  <ul>
+    <li>Mancozeb – Fungicide for apples, vegetables, and potato crops</li>
+    <li>Carbendazim – Protects crops from fungal infections like blights</li>
+    <li>Dichlorvos – Insecticide for stored grain and vegetable pests</li>
+  </ul>
+</div>
+
+<div class="state-card">
+  <h3>Jharkhand</h3>
+  <ul>
+    <li>Carbaryl – Insecticide for leaf-eating insects in vegetables and fruits</li>
+    <li>Malathion – Controls mosquitoes and crop pests</li>
+    <li>Endosulfan – Limited use insecticide for vegetables and cotton</li>
+  </ul>
+</div>
+
+<div class="state-card">
+  <h3>Karnataka</h3>
+  <ul>
+    <li>Glyphosate – Herbicide for weed control in sugarcane and maize</li>
+    <li>Imidacloprid – Protects crops from aphids and whiteflies</li>
+    <li>Chlorpyrifos – Controls a wide range of insect pests</li>
+  </ul>
+</div>
+
+<div class="state-card">
+  <h3>Kerala</h3>
+  <ul>
+    <li>Monocrotophos – Controls sucking pests in rice and vegetables</li>
+    <li>Carbendazim – Fungicide for vegetable and spice crops</li>
+    <li>Malathion – For vegetable, coconut, and plantation crop pests</li>
+  </ul>
+</div>
+
+<div class="state-card">
+  <h3>Madhya Pradesh</h3>
+  <ul>
+    <li>Triazophos – Controls borers in paddy and maize</li>
+    <li>Chlorpyrifos – Protects crops from chewing and sucking pests</li>
+    <li>Imidacloprid – Systemic insecticide for aphids and leafhoppers</li>
+  </ul>
+</div>
+
+<div class="state-card">
+  <h3>Maharashtra</h3>
+  <ul>
+    <li>Imidacloprid – Controls pests in cotton, sugarcane, and vegetables</li>
+    <li>Carbendazim – Fungicide for cereals, fruits, and vegetables</li>
+    <li>Glyphosate – Herbicide for weed management in crops and orchards</li>
+  </ul>
+</div>
+
+<div class="state-card">
+  <h3>Manipur</h3>
+  <ul>
+    <li>Mancozeb – Fungicide for vegetable and fruit crops</li>
+    <li>Carbendazim – Protects crops from fungal infections</li>
+    <li>Malathion – Insecticide for vegetable and horticultural pests</li>
+  </ul>
+</div>
+
+<div class="state-card">
+  <h3>Meghalaya</h3>
+  <ul>
+    <li>Chlorantraniliprole – Controls lepidopteran pests like caterpillars</li>
+    <li>Malathion – Broad-spectrum insecticide for vegetable crops</li>
+    <li>Carbaryl – Insecticide for chewing insects in horticulture</li>
+  </ul>
+</div>
+
+<div class="state-card">
+  <h3>Mizoram</h3>
+  <ul>
+    <li>Carbendazim – Fungicide for fruits and vegetables</li>
+    <li>Mancozeb – Controls leaf spots and blights</li>
+    <li>Endosulfan – Limited-use insecticide for vegetables</li>
+  </ul>
+</div>
+
+<div class="state-card">
+  <h3>Nagaland</h3>
+  <ul>
+    <li>Carbaryl – Controls chewing pests in vegetables and fruits</li>
+    <li>Malathion – Insecticide for field and horticultural crops</li>
+    <li>Imidacloprid – Protects crops from sucking pests</li>
+  </ul>
+</div>
+
+<div class="state-card">
+  <h3>Odisha</h3>
+  <ul>
+    <li>Triazophos – For stem borers and leaf-eating pests</li>
+    <li>Carbofuran – Soil insecticide for paddy and maize</li>
+    <li>Chlorpyrifos – Broad-spectrum insecticide for crops</li>
+  </ul>
+</div>
+
+<div class="state-card">
+  <h3>Punjab</h3>
+  <ul>
+    <li>Monocrotophos – Controls sucking pests in rice and vegetables</li>
+    <li>Chlorpyrifos – Insecticide for cereals and vegetable crops</li>
+    <li>Glyphosate – Herbicide for weed management in sugarcane and cotton</li>
+  </ul>
+</div>
+
+<div class="state-card">
+  <h3>Rajasthan</h3>
+  <ul>
+    <li>Endosulfan – Limited-use insecticide for vegetables and cotton</li>
+    <li>Imidacloprid – Systemic insecticide for sucking pests</li>
+    <li>Carbaryl – Insecticide for leaf-eating pests</li>
+  </ul>
+</div>
+
+<div class="state-card">
+  <h3>Sikkim</h3>
+  <ul>
+    <li>Mostly Organic – Very limited pesticide use to promote organic farming</li>
+  </ul>
+</div>
+<div class="state-card">
+  <h3>Tamil Nadu</h3>
+  <ul>
+    <li>Glyphosate – Non-selective herbicide for weed control in paddy and sugarcane</li>
+    <li>Chlorpyrifos – Insecticide for cotton, vegetables, and fruit crops</li>
+    <li>Carbendazim – Fungicide for cereals, pulses, and vegetable crops</li>
+  </ul>
+</div>
+
+<div class="state-card">
+  <h3>Telangana</h3>
+  <ul>
+    <li>Monocrotophos – Controls sap-sucking pests in cotton and vegetables</li>
+    <li>Imidacloprid – Systemic insecticide for whiteflies and aphids</li>
+    <li>Triazophos – For stem borers and leaf-eating pests in paddy and maize</li>
+  </ul>
+</div>
+
+<div class="state-card">
+  <h3>Tripura</h3>
+  <ul>
+    <li>Mancozeb – Fungicide for vegetable and fruit crops</li>
+    <li>Carbendazim – Protects crops from fungal infections</li>
+    <li>Malathion – Insecticide for vegetables and horticultural crops</li>
+  </ul>
+</div>
+
+<div class="state-card">
+  <h3>Uttar Pradesh</h3>
+  <ul>
+    <li>Carbofuran – Soil insecticide for paddy, maize, and sugarcane</li>
+    <li>Endosulfan – Limited-use insecticide for vegetables and cotton</li>
+    <li>Triazophos – Controls stem borers and leaf-eating pests</li>
+  </ul>
+</div>
+
+<div class="state-card">
+  <h3>Uttarakhand</h3>
+  <ul>
+    <li>Chlorpyrifos – Broad-spectrum insecticide for cereals and vegetables</li>
+    <li>Mancozeb – Fungicide for vegetables and fruit crops</li>
+    <li>Carbendazim – Protects crops from fungal infections and blights</li>
+  </ul>
+</div>
+
+<div class="state-card">
+  <h3>West Bengal</h3>
+  <ul>
+    <li>Carbaryl – Controls chewing pests in vegetables and rice</li>
+    <li>Monocrotophos – Systemic insecticide for sap-sucking pests</li>
+    <li>Chlorantraniliprole – Effective against caterpillars and other lepidopteran pests</li>
+  </ul>
+</div>
+
+<!-- Union Territories -->
+
+<div class="state-card">
+  <h3>Andaman & Nicobar Islands</h3>
+  <ul>
+    <li>Malathion – Controls pests in coconut, arecanut, and vegetables</li>
+    <li>Mancozeb – Fungicide for fruit and vegetable crops</li>
+    <li>Carbaryl – Insecticide for chewing pests in vegetables</li>
+  </ul>
+</div>
+
+<div class="state-card">
+  <h3>Chandigarh</h3>
+  <ul>
+    <li>Limited Urban Use – Mostly ornamental and garden pest control</li>
+  </ul>
+</div>
+
+<div class="state-card">
+  <h3>Dadra & Nagar Haveli and Daman & Diu</h3>
+  <ul>
+    <li>Carbendazim – Fungicide for vegetable and horticultural crops</li>
+    <li>Chlorpyrifos – Controls a wide range of insect pests</li>
+  </ul>
+</div>
+
+<div class="state-card">
+  <h3>Delhi</h3>
+  <ul>
+    <li>Mostly Urban – Limited agricultural pesticide use; mainly for gardens and urban crops</li>
+  </ul>
+</div>
+
+<div class="state-card">
+  <h3>Jammu & Kashmir</h3>
+  <ul>
+    <li>Mancozeb – Fungicide for fruits, vegetables, and saffron crops</li>
+    <li>Carbendazim – Protects from fungal infections in cereals and vegetables</li>
+    <li>Chlorpyrifos – Broad-spectrum insecticide for fruit orchards and vegetables</li>
+  </ul>
+</div>
+
+<div class="state-card">
+  <h3>Ladakh</h3>
+  <ul>
+    <li>Organic/Minimal Pesticide Use – Mostly natural farming practices due to cold arid climate</li>
+  </ul>
+</div>
+
+<div class="state-card">
+  <h3>Lakshadweep</h3>
+  <ul>
+    <li>Organic/Minimal Pesticide Use – Islands focus on coconut and horticulture with very limited chemical use</li>
+  </ul>
+</div>
+
+<div class="state-card">
+  <h3>Puducherry</h3>
+  <ul>
+    <li>Carbendazim – Fungicide for vegetable and fruit crops</li>
+    <li>Mancozeb – Protects vegetables and fruits from fungal diseases</li>
+    <li>Chlorpyrifos – Insecticide for chewing and sucking pests</li>
+  </ul>
+</div>
+
+      
+      </div>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about" class="about">
+    <div class="container">
+      <h2>About This Website</h2>
+      <p>
+
+This website is designed to inform and guide farmers, students, researchers, and anyone interested in agriculture about pesticides used across India. It provides a state- and UT-wise list of commonly used pesticides, their purposes, and the crops they protect.<br><br>
+
+The goal is to make complex agricultural information easy to access and understand. Users can search for a specific state or union territory to see which pesticides are commonly used there and what problems they help solve.<br><br>
+
+Additionally, the site highlights safe pesticide practices, regional differences in usage, and encourages awareness about organic and minimal-chemical farming, helping readers make informed decisions about crop protection and sustainability.<br><br>
+
+In short, this website is a practical reference for understanding how farmers protect crops, the role of pesticides, and the balance between productivity and environmental safety.</p>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer id="contact">
+    <div class="container">
+      <p>📩 Email: info@pesticidesindia.com | 📞 +91-9204380297</p>
+      <p>© 2025 Pesticides of India. All Rights Reserved.</p>
+    </div>
+  </footer>
+
+  <script src="Abhay.js"></script>
+</body>
+</html>
